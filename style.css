@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(Fondo1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.login{
+    width: 250px;
+    height: 320px;
+    display: flex;
+    justify-content: center; /* centra horizontalmente */
+    align-items: center; /* centra verticalmente */
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.login form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.login form input{
+    
+    border: none;
+    padding: 3px;
+    border-bottom: 1px solid white;
+    background-color: transparent;
+}
+.login form input:focus{
+    outline: none;
+    border-bottom: 1px solid rgb(0, 162, 255);
+}
+
+.login form button{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(32, 109, 180, 0.611);
+    color: white;
+    cursor: pointer;
+}
